@@ -1,0 +1,227 @@
+
+@media (max-width: 1199px) {
+
+.order-section {
+    width: 100%;
+        max-width: 100%;
+        /* display: none; */
+        padding: 0px;
+}
+
+.order-box {
+    width: 100%;
+}
+
+.order-section h2 {
+    font-size: 20px;
+    font-weight: 700;
+}
+
+}
+@media (max-width: 991px) {
+        .col-sm-6 {
+        width: 50% !important;
+    }
+
+    .techek-content h2 {
+        font-size: 20px;
+    }
+
+}
+
+
+@media (max-width: 767px) {
+.qrcode {
+    padding-top: 20px;
+}
+
+.map-content {
+    height: 200px;
+    margin-bottom: 20px;
+}
+
+
+
+
+    .mobile-bottom {
+        display: flex;
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        justify-content: space-around;
+        align-items: center;
+        padding: 20px 0;
+        z-index: 9999;
+        border-top: 1px solid #e5e5e5;
+        box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    }
+
+
+
+
+
+    .mobile-item img {
+        width: 24px;
+        height: 24px;
+        display: block;
+        margin: auto;
+    }
+
+        .mobile-bottom {
+        padding: 10px 0;
+    }
+
+    /* .mobile-bottom {
+    display: block; display  flax sa show ho rahun hai 
+} */
+}
+
+
+@media (max-width: 575px) {
+        .col-sm-6 {
+        width: 100% !important;
+    }
+
+    .hero {
+    height: 300px;
+    background: url(../image/slider.jpg) center / cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    padding-top: 6px;
+}
+
+
+.hero-content h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.hero-content .hero-btn {
+    padding: 9px 20px;
+}
+
+.scroll-icon {
+    bottom: 10%;
+}
+
+.story-title {
+    font-size: 20px;
+}
+
+section {
+    margin: 30px 0px;
+}
+
+.story-subtitle {
+    text-align: justify;
+    line-height: 33px;
+}
+
+.story-content h3 {
+    font-size: 20px;
+    text-align: center;
+}
+
+.menu-category {
+    font-size: 20px;
+    text-align: center;
+}
+
+.mb-5 {
+    margin-bottom: 1rem !important;
+}
+
+.menu-list li {
+    font-size: 14px;
+}
+
+.family-title {
+    text-align: center;
+    font-size: 20px;
+}
+
+.family-subtitle {
+    text-align: justify;
+}
+.service-card p{
+    font-size: 14px;
+}
+
+.service-card h5{
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.swiper-button-prev {
+    display: none;
+}
+
+.swiper-button-next{
+    display: none;
+}
+
+.about-sectiok {
+    background-image: url(../image/cheelgadibottom.jpg);
+    width: 100%;
+    height: 155px;
+    object-fit: cover;
+    background-position: center;
+}
+
+.about-hadding {
+    text-align: center;
+    padding-top: 58px;
+}
+.about-hadding h2 {
+    font-size: 20px;
+    color: rgb(0, 255, 76);
+}
+
+.qrcode {
+    padding-top: 20px;
+}
+
+.rts-contact-fluid .rts-btn {
+    margin-bottom: 20px;
+}
+
+
+form input, form textarea {
+    font-size: 13px;
+}
+
+
+.navbar-brand img {
+    height: 50px;
+}
+
+
+.order-btna {
+    padding: 11px 30px;
+}
+
+
+.navbar-expand-lg .navbar-nav {
+    gap: 10px;
+}
+
+    .story-content h3 {
+        padding-top: 10px;
+    }
+
+    .sec-title .title {
+        padding-top: 20px;
+    }
+
+    .menu-list-box {
+    padding: 8px;
+}
+
+.all-menu h2 {
+    font-size: 20px;
+}
+}
